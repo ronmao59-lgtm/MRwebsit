@@ -1,0 +1,21 @@
+VANTA.BIRDS({
+  el: "#vanta-bg",
+  mouseControls: true,
+  touchControls: true,
+  gyroControls: false,
+  minHeight: 200.00,
+  minWidth: 200.00,
+  scale: 1.00,
+  scaleMobile: 1.00,
+  backgroundColor: 0x050510,
+  color1: 0x00d4ff,
+  color2: 0xb44fff,
+  colorMode: "lerp",
+  birdSize: 1.2,
+  wingSpan: 28,
+  speedLimit: 4,
+  separation: 60,
+  alignment: 50,
+  cohesion: 50,
+  quantity: 3
+});
